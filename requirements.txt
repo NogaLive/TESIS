@@ -1,0 +1,12 @@
+streamlit
+pandas
+scikit-learn
+sentence-transformers
+nltk
+python-dotenv
+requests
+google-genai
+openpyxl
+python-docx
+matplotlib
+seaborn

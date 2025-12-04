@@ -1,0 +1,7 @@
+﻿etapa,tiempo_segundos
+Carga de datos,0.009922981262207031
+Preprocesamiento,0.015749692916870117
+Generación de embeddings,21.045555591583252
+Clustering (KMeans interno),1.8066394329071045
+Generación de reportes LLM,86.44372344017029
+Total,109.3215913772583
